@@ -2,13 +2,13 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-df=pd.read_csv("Mental_Health_FAQ.csv")
+df=pd.read_csv("Mental_Health_FAQ.csv") # load dataset (.csv)
 
+# building tf-idf matrix
 vectorizer = TfidfVectorizer(stop_words='english')
-
-
 tfidf_matrix= vectorizer.fit_transform(df['Questions'])
 
+# question and answer process using loop
 while True:
     user_question = input("Ask me something: ")
     if user_question.lower() == "quit":
