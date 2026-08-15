@@ -1,0 +1,4 @@
+venv/
+Mental_Health_FAQ.csv
+__pycache__/
+*.pyc
