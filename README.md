@@ -22,6 +22,6 @@ pip install -r requirements.txt
 
 4. **Run the chatbot**
 ``` bash
-python3 chatera.py
+python3 chatara.py
 ```
 
